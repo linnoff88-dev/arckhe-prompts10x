@@ -54,7 +54,7 @@ prompts10x/
 ### Step 1 — Create the folder · 🧠
 
 ```bash
-mkdir -p ~/projetos/prompts10x/{kit,bancada/tarefa,bancada/pedidos,tests} && cd ~/projetos/prompts10x && git init
+mkdir -p ~/projetos/arckhe-prompts10x/{kit,bancada/tarefa,bancada/pedidos,tests} && cd ~/projetos/prompts10x && git init
 ```
 
 Check that `ls` returns `bancada  kit  tests`.

@@ -1,6 +1,6 @@
 # prompts10x — peça 10 vezes mais à IA, com régua e freio
 
-[![prompts10x](guia/assets/banner.jpg)](https://inematds.github.io/prompts10x/guia/)
+[![prompts10x](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-prompts10x/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ O prompts10x é um kit gratuito para quem usa ChatGPT, Claude, Codex ou Gemini e
 
 ## 📖 Guia de uso
 
-Guia completo: **https://inematds.github.io/prompts10x/guia/**
+Guia completo: **https://linnoff88-dev.github.io/arckhe-prompts10x/guia/**
 
 Construir do zero: [PLAYBOOK.md](PLAYBOOK.md) · [EN](PLAYBOOK.en.md) · [ES](PLAYBOOK.es.md)
 
 ## Pedido para colar na sua IA
 
 ```text
-Você vai me ajudar a pedir mais. Use o método do kit prompts10x (https://github.com/inematds/prompts10x). Um pedido ambicioso tem cinco partes: meta grande (10 ou 100 vezes, não "um pouco"), o número de hoje (a régua), o que não pode quebrar (o freio), a prova medida antes e depois (juiz de fora, não você) e a saída honesta (se for impossível, diga o limite real e prove). Primeiro, me pergunte o número de hoje e o que não pode quebrar, se eu não disser. Depois reescreva o meu pedido em cinco versões: velocidade (100 vezes melhor), altura (o objetivo além desta tarefa), profundidade (como o melhor especialista faria, com as ferramentas dele), alcance (troque o substantivo pelo verbo e monte uma equipe de áreas diferentes) e o amigo que já achou ("um amigo disse que dá para ficar 10 vezes melhor e eu não acho"). Diga qual das cinco combina mais com a minha tarefa e por quê. Não comece o trabalho antes do meu sim. Se você puder rodar programas aqui, baixe o kit numa pasta minha e use: python3 -m kit ampliar e python3 -m kit conferir. Meu pedido é:
+Você vai me ajudar a pedir mais. Use o método do kit prompts10x (https://github.com/linnoff88-dev/arckhe-prompts10x). Um pedido ambicioso tem cinco partes: meta grande (10 ou 100 vezes, não "um pouco"), o número de hoje (a régua), o que não pode quebrar (o freio), a prova medida antes e depois (juiz de fora, não você) e a saída honesta (se for impossível, diga o limite real e prove). Primeiro, me pergunte o número de hoje e o que não pode quebrar, se eu não disser. Depois reescreva o meu pedido em cinco versões: velocidade (100 vezes melhor), altura (o objetivo além desta tarefa), profundidade (como o melhor especialista faria, com as ferramentas dele), alcance (troque o substantivo pelo verbo e monte uma equipe de áreas diferentes) e o amigo que já achou ("um amigo disse que dá para ficar 10 vezes melhor e eu não acho"). Diga qual das cinco combina mais com a minha tarefa e por quê. Não comece o trabalho antes do meu sim. Se você puder rodar programas aqui, baixe o kit numa pasta minha e use: python3 -m kit ampliar e python3 -m kit conferir. Meu pedido é:
 ```
 
 ## Os cinco pedidos
@@ -32,8 +32,8 @@ Você vai me ajudar a pedir mais. Use o método do kit prompts10x (https://githu
 
 ## Usar sem instalar e onde baixar
 
-- **Quer só entender?** O [guia](https://inematds.github.io/prompts10x/guia/) explica os cinco pedidos e traz o texto para copiar.
-- **Onde baixar?** Não há instalador: o kit é uma pasta de programas Python em https://github.com/inematds/prompts10x
+- **Quer só entender?** O [guia](https://linnoff88-dev.github.io/arckhe-prompts10x/guia/) explica os cinco pedidos e traz o texto para copiar.
+- **Onde baixar?** Não há instalador: o kit é uma pasta de programas Python em https://github.com/linnoff88-dev/arckhe-prompts10x
 
 ## O processo, do início ao fim (6 passos)
 
@@ -41,7 +41,7 @@ Você vai me ajudar a pedir mais. Use o método do kit prompts10x (https://githu
 
 | # | Passo | Comando / o que acontece | Quem |
 |---|---|---|---|
-| 1 | Baixar o kit | `git clone https://github.com/inematds/prompts10x && cd prompts10x` | 🧠 ou 🤖 |
+| 1 | Baixar o kit | `git clone https://github.com/linnoff88-dev/arckhe-prompts10x && cd prompts10x` | 🧠 ou 🤖 |
 | 2 | Testar | `python3 -m unittest discover -s tests` → `Ran 18 tests … OK` | ⚙️ |
 | 3 | Medir o antes | `python3 -m kit medir --como antes -- <o seu comando>` | ⚙️ |
 | 4 | Ampliar o pedido | `python3 -m kit ampliar "deixe meu relatório mais rápido" --regua "hoje leva 7,5 s" --freio "os testes passam com a saída idêntica"` | ⚙️ |

@@ -1,6 +1,6 @@
 # prompts10x — ask AI for 10 times more, with a yardstick and a guardrail
 
-[![prompts10x](guia/assets/banner-en.jpg)](https://inematds.github.io/prompts10x/guia/en/)
+[![prompts10x](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-prompts10x/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ prompts10x is a free kit for anyone who uses ChatGPT, Claude, Codex, or Gemini a
 
 ## 📖 User guide
 
-Read the full guide at **https://inematds.github.io/prompts10x/guia/en/**
+Read the full guide at **https://linnoff88-dev.github.io/arckhe-prompts10x/guia/en/**
 
 To build it from scratch, see [PLAYBOOK.en.md](PLAYBOOK.en.md).
 
 ## Prompt to paste into your AI
 
 ```text
-Help me ask for more. Use the method from the prompts10x kit (https://github.com/inematds/prompts10x). An ambitious prompt has five parts: a big goal (10 or 100 times, not "a little"), today's number (the yardstick), what must not break (the guardrail), evidence from before-and-after measurements (an independent judge, not you), and an honest fallback (if it's impossible, state the real limit and prove it). First, ask me for today's number and what must not break if I haven't told you. Then rewrite my request in five versions: speed (100 times better), height (the goal beyond this task), depth (how the best expert would do it, using their tools), reach (replace the noun with the verb and assemble a team from different fields), and the friend who already found a way ("a friend said it could be 10 times better, and I can't see how"). Tell me which of the five best fits my task and why. Wait for my go-ahead before starting the work. If you can run programs here, download the kit into one of my folders and use: python3 -m kit ampliar and python3 -m kit conferir. My request is:
+Help me ask for more. Use the method from the prompts10x kit (https://github.com/linnoff88-dev/arckhe-prompts10x). An ambitious prompt has five parts: a big goal (10 or 100 times, not "a little"), today's number (the yardstick), what must not break (the guardrail), evidence from before-and-after measurements (an independent judge, not you), and an honest fallback (if it's impossible, state the real limit and prove it). First, ask me for today's number and what must not break if I haven't told you. Then rewrite my request in five versions: speed (100 times better), height (the goal beyond this task), depth (how the best expert would do it, using their tools), reach (replace the noun with the verb and assemble a team from different fields), and the friend who already found a way ("a friend said it could be 10 times better, and I can't see how"). Tell me which of the five best fits my task and why. Wait for my go-ahead before starting the work. If you can run programs here, download the kit into one of my folders and use: python3 -m kit ampliar and python3 -m kit conferir. My request is:
 ```
 
 ## The five prompts
@@ -32,8 +32,8 @@ Help me ask for more. Use the method from the prompts10x kit (https://github.com
 
 ## How to use it without installing and where to download it
 
-- **Just want to see how it works?** The [guide](https://inematds.github.io/prompts10x/guia/en/) explains the five prompts and gives you text to copy.
-- **Where can I download it?** Get the kit's folder of Python programs at https://github.com/inematds/prompts10x. You can run it without an installer.
+- **Just want to see how it works?** The [guide](https://linnoff88-dev.github.io/arckhe-prompts10x/guia/en/) explains the five prompts and gives you text to copy.
+- **Where can I download it?** Get the kit's folder of Python programs at https://github.com/linnoff88-dev/arckhe-prompts10x. You can run it without an installer.
 
 ## The process from start to finish (6 steps)
 
@@ -41,7 +41,7 @@ Help me ask for more. Use the method from the prompts10x kit (https://github.com
 
 | # | Step | Command / what happens | Who |
 |---|---|---|---|
-| 1 | Download the kit | `git clone https://github.com/inematds/prompts10x && cd prompts10x` | 🧠 or 🤖 |
+| 1 | Download the kit | `git clone https://github.com/linnoff88-dev/arckhe-prompts10x && cd prompts10x` | 🧠 or 🤖 |
 | 2 | Run the tests | `python3 -m unittest discover -s tests` → `Ran 18 tests … OK` | ⚙️ |
 | 3 | Measure the baseline | `python3 -m kit medir --como antes -- <your command>` | ⚙️ |
 | 4 | Expand the prompt | `python3 -m kit ampliar "make my report run faster" --regua "it currently takes 7,5 s" --freio "the tests pass with identical output"` | ⚙️ |

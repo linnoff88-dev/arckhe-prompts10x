@@ -1,6 +1,6 @@
 # prompts10x — pídele 10 veces más a la IA, con una regla y un freno
 
-[![prompts10x](guia/assets/banner-es.jpg)](https://inematds.github.io/prompts10x/guia/es/)
+[![prompts10x](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-prompts10x/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
@@ -10,14 +10,14 @@ prompts10x es un kit gratuito para quienes usan ChatGPT, Claude, Codex o Gemini 
 
 ## 📖 Guía de uso
 
-Guía completa en **https://inematds.github.io/prompts10x/guia/es/**
+Guía completa en **https://linnoff88-dev.github.io/arckhe-prompts10x/guia/es/**
 
 Para construirlo desde cero, consulta [PLAYBOOK.es.md](PLAYBOOK.es.md).
 
 ## Petición para pegar en tu IA
 
 ```text
-Vas a ayudarme a pedir más. Usa el método del kit prompts10x (https://github.com/inematds/prompts10x). Una petición ambiciosa tiene cinco partes: una meta grande (10 o 100 veces, no "un poco"), el valor actual (la regla), lo que no puede romperse (el freno), una prueba con mediciones antes y después (un juez externo, no tú) y una salida honesta (si es imposible, indica el límite real y demuéstralo). Primero, pregúntame cuál es el valor actual y qué no puede romperse, si no te lo digo. Luego reescribe mi petición en cinco versiones: velocidad (100 veces mejor), altura (el objetivo que va más allá de esta tarea), profundidad (cómo lo haría el mejor especialista, con sus propias herramientas), alcance (cambia el sustantivo por un verbo y reúne un equipo de distintas áreas) y el amigo que ya lo encontró ("un amigo dijo que se puede mejorar 10 veces y yo no encuentro cómo"). Dime cuál de las cinco encaja mejor con mi tarea y por qué. No empieces a trabajar hasta que te diga que sí. Si puedes ejecutar programas aquí, descarga el kit en una carpeta mía y usa: python3 -m kit ampliar y python3 -m kit conferir. Mi petición es:
+Vas a ayudarme a pedir más. Usa el método del kit prompts10x (https://github.com/linnoff88-dev/arckhe-prompts10x). Una petición ambiciosa tiene cinco partes: una meta grande (10 o 100 veces, no "un poco"), el valor actual (la regla), lo que no puede romperse (el freno), una prueba con mediciones antes y después (un juez externo, no tú) y una salida honesta (si es imposible, indica el límite real y demuéstralo). Primero, pregúntame cuál es el valor actual y qué no puede romperse, si no te lo digo. Luego reescribe mi petición en cinco versiones: velocidad (100 veces mejor), altura (el objetivo que va más allá de esta tarea), profundidad (cómo lo haría el mejor especialista, con sus propias herramientas), alcance (cambia el sustantivo por un verbo y reúne un equipo de distintas áreas) y el amigo que ya lo encontró ("un amigo dijo que se puede mejorar 10 veces y yo no encuentro cómo"). Dime cuál de las cinco encaja mejor con mi tarea y por qué. No empieces a trabajar hasta que te diga que sí. Si puedes ejecutar programas aquí, descarga el kit en una carpeta mía y usa: python3 -m kit ampliar y python3 -m kit conferir. Mi petición es:
 ```
 
 ## Las cinco peticiones
@@ -32,8 +32,8 @@ Vas a ayudarme a pedir más. Usa el método del kit prompts10x (https://github.c
 
 ## Cómo usarlo sin instalarlo y dónde descargarlo
 
-- **¿Solo quieres entenderlo?** La [guía](https://inematds.github.io/prompts10x/guia/es/) explica las cinco peticiones e incluye el texto para copiar.
-- **¿Dónde descargarlo?** El kit se distribuye como una carpeta de programas en Python en https://github.com/inematds/prompts10x
+- **¿Solo quieres entenderlo?** La [guía](https://linnoff88-dev.github.io/arckhe-prompts10x/guia/es/) explica las cinco peticiones e incluye el texto para copiar.
+- **¿Dónde descargarlo?** El kit se distribuye como una carpeta de programas en Python en https://github.com/linnoff88-dev/arckhe-prompts10x
 
 ## El proceso, de principio a fin (6 pasos)
 
@@ -41,7 +41,7 @@ Vas a ayudarme a pedir más. Usa el método del kit prompts10x (https://github.c
 
 | # | Paso | Comando / qué ocurre | Quién |
 |---|---|---|---|
-| 1 | Descargar el kit | `git clone https://github.com/inematds/prompts10x && cd prompts10x` | 🧠 o 🤖 |
+| 1 | Descargar el kit | `git clone https://github.com/linnoff88-dev/arckhe-prompts10x && cd prompts10x` | 🧠 o 🤖 |
 | 2 | Ejecutar las pruebas | `python3 -m unittest discover -s tests` → `Ran 18 tests … OK` | ⚙️ |
 | 3 | Medir antes | `python3 -m kit medir --como antes -- <tu comando>` | ⚙️ |
 | 4 | Ampliar la petición | `python3 -m kit ampliar "haz que mi informe se genere más rápido" --regua "hoy tarda 7,5 s" --freio "las pruebas pasan con una salida idéntica"` | ⚙️ |

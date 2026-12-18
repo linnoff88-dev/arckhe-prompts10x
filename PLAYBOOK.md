@@ -54,7 +54,7 @@ prompts10x/
 ### Passo 1 — Criar a pasta · 🧠
 
 ```bash
-mkdir -p ~/projetos/prompts10x/{kit,bancada/tarefa,bancada/pedidos,tests} && cd ~/projetos/prompts10x && git init
+mkdir -p ~/projetos/arckhe-prompts10x/{kit,bancada/tarefa,bancada/pedidos,tests} && cd ~/projetos/prompts10x && git init
 ```
 
 Conferência: `ls` → `bancada  kit  tests`.
